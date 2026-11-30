@@ -2,7 +2,7 @@
 // @name         [Posh] Sales Highlighter
 // @namespace    https://github.com/myouisaur/Work_CN
 // @icon         https://posh.vip/favicon.ico
-// @version      6.5
+// @version      6.6
 // @description  Highlights active ticket sales, injects venue names, provides tab-isolated multi-filter controls, and summarizes sales with timeline badges.
 // @author       Xiv
 // @match        *://*.posh.vip/*
@@ -148,6 +148,7 @@
                 "32-23 Steinway St, Astoria, NY 11103",
                 "32-23 Steinway St, Long Island City, NY 11103"
             ],
+            "Rumpus Room": ["249 Eldridge St, New York, NY 10002"],
             "San Antonios": ["247 Eldridge St, New York, NY 10002"],
             "Secret Location": ["63-01 Fresh Pond Rd, Ridgewood, NY 11385"],
             "Silver Lining": ["145 Bowery, New York, NY 10002"],
